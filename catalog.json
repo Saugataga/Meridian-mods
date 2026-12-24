@@ -14,14 +14,14 @@
     },
     {
       "id": "cobadevet.ascensionmenu",
-      "name": "Ascension Menu Companion",
+      "name": "Ascension Menu",
       "author": "cobadevet",
-      "description": "Edit a live character, pill tolerance and toxicity, roots, reputation and Dao. Optional shortcut to the separately installed full editor.",
+      "description": "Windows full editor for 0.14.11 with character creation, in-game tools and pill management. Use a clean game copy and disable Heaven Defier.",
       "repo": "cobadevet/AscensionMenu",
       "asset": "AscensionMenu-Meridian-*.zip",
       "prerelease": true,
       "tags": ["editor", "character"],
-      "meridian": "0.3.3",
+      "meridian": "0.3.5",
       "games": ["0.14.11"],
       "homepage": "https://github.com/cobadevet/AscensionMenu/tree/main/Meridian"
     }
